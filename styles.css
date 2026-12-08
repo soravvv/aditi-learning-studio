@@ -1,0 +1,5 @@
+/* Base tokens; implement the remaining layout using BEM. */
+:root { --ink: #172D38; --accent: #176B60; --surface: #F6F4ED; --muted: #53666C; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: var(--ink); }
+img { max-width: 100%; height: auto; }
