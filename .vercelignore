@@ -1,0 +1,9 @@
+node_modules
+tests
+package.json
+package-lock.json
+.stylelintrc.json
+.htmlvalidate.json
+.gitignore
+README.md
+TESTING.md
